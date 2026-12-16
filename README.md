@@ -18,11 +18,13 @@
 ## 🎮 ABOUT ME
 
 <!-- ✍️ Viết giới thiệu của bạn ở dưới dòng này -->
-Hi, I'm Foxie. I'm a 3rd-year student majoring in Computer Science at International University.
+Hi, I'm Foxie. I'm a 3rd-year Computer Science student at International University.
 
 
 🔭 I'm currently working on: Traveler Journey Game and other games.
+
 🌱 I'm currently learning: Java, Unity, C++...
+
 ⚡ Passionate about Game Development and Software Engineering
 <!-- Gợi ý: có thể dùng danh sách kiểu "player stats" như bên dưới, xoá nếu không thích
 - 🔭 I'm currently working on: ...
