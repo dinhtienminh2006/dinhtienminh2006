@@ -54,7 +54,7 @@ Hi, I'm Foxie. I'm a 3rd-year Computer Science student at International Universi
 ### 🗄️ Database & DevOps
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,docker,linux&theme=dark" alt="database and devops" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="database and devops" />
 </p>
 
 ### 🕹️ Tools
